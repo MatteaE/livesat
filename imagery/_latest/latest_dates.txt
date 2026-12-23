@@ -3,7 +3,7 @@ barkrak          2026-12-21  s2
 batysh_sook      2026-12-22  s2
 ggp              2026-12-21  s2
 gl354            2026-12-22  s2
-gl457            2026-12-20  s2
+gl457            2026-12-22  ls
 gl599            2026-12-20  s2
 golubin          2026-12-22  ls
 gorbunov         2026-12-22  ls
